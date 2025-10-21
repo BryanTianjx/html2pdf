@@ -25,11 +25,7 @@
 
 ### 安装 html2pdf
 
-```bash
-pip install html2pdf
-```
-
-或者从源码安装：
+从源码安装：
 
 ```bash
 git clone https://github.com/BryanTianjx/html2pdf.git
@@ -154,4 +150,5 @@ html2pdf https://example.com/page.html -o output.pdf
 
 - [WeasyPrint](https://weasyprint.org/) - PDF 生成引擎
 - [Requests](https://docs.python-requests.org/en/master/) - HTTP 库
+
 - [Beautiful Soup](https://www.crummy.com/software/BeautifulSoup/) - HTML 解析库
