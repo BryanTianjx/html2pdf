@@ -2,7 +2,7 @@
 
 [![PyPI](https://img.shields.io/pypi/v/html2pdf)](https://pypi.org/project/html2pdf/)
 [![Python Version](https://img.shields.io/pypi/pyversions/html2pdf)](https://pypi.org/project/html2pdf/)
-[![License](https://img.shields.io/pypi/l/html2pdf)](https://github.com/yourname/html2pdf/blob/main/LICENSE)
+[![License](https://img.shields.io/pypi/l/html2pdf)](https://github.com/BryanTianjx/html2pdf/blob/main/LICENSE)
 
 将在线 HTML 页面（含 CSS/图片）转换为高质量 PDF 的命令行工具。
 
@@ -32,7 +32,7 @@ pip install html2pdf
 或者从源码安装：
 
 ```bash
-git clone https://github.com/yourname/html2pdf.git
+git clone https://github.com/BryanTianjx/html2pdf.git
 cd html2pdf
 pip install -r requirements.txt
 pip install -e .

@@ -10,9 +10,8 @@ setup(
     description="将在线 HTML 页面（含 CSS/图片）转换为高质量 PDF",
     long_description=long_description,
     long_description_content_type="text/markdown",
-    author="Your Name",
-    author_email="you@example.com",
-    url="https://github.com/yourname/html2pdf",
+    author="BryanTianjx",
+    url="https://github.com/BryanTianjx/html2pdf",
     packages=find_packages(),
     install_requires=[
         "requests",
